@@ -1,8 +1,8 @@
-# TaskManager privacy policy
+# Lujing privacy policy
 
-*Last updated: 28 November 2026*
+*Last updated: 1 December 2026*
 
-TaskManager is a personal Android app. This policy explains what it does with your data.
+Lujing is a personal Android app. This policy explains what it does with your data.
 
 ## Data stored on your device
 
@@ -13,7 +13,9 @@ Your tasks (titles, notes, dates and dependencies) are stored only in the app's 
 If you connect a Google account, the app uses the Google Tasks API, with the permission you grant, to:
 
 - read the tasks in the Google Tasks list you choose, including a one-time import of its open tasks;
-- create, update, complete and delete tasks in that list, to keep it in step with the app.
+- create, update, complete and delete tasks in that list, to keep it in step with the app;
+- if you turn on "Locked tasks in Google", create a second list named "Locked tasks", keep your locked tasks in
+  it, and move tasks between the two lists as they lock and unlock.
 
 Sign-in is handled by Google; the app never sees your password. The app only accesses Google Tasks; it does not
 access other Google data.
@@ -24,7 +26,7 @@ Your data is not sent to the developer or to any third party. The app has no ana
 
 ## Limited use
 
-TaskManager's use and transfer of information received from Google APIs adheres to the
+Lujing's use and transfer of information received from Google APIs adheres to the
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 including the Limited Use requirements.
 

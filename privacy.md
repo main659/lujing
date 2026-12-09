@@ -1,12 +1,15 @@
 # Lujing privacy policy
 
-*Last updated: 1 December 2026*
+*Last updated: 9 December 2026*
 
 Lujing is a personal Android app. This policy explains what it does with your data.
 
 ## Data stored on your device
 
-Your tasks (titles, notes, dates and dependencies) are stored only in the app's local database on your phone.
+Your tasks (titles, notes, dates, dependencies and other details) are stored in the app's local database on your
+phone. If backup is turned on in your Android settings, Android may include this data in your device backup, which
+is managed by Google and not accessible to the developer. If you connect Google Tasks, tasks are also copied there,
+as described below.
 
 ## Google Tasks
 
@@ -22,7 +25,7 @@ access other Google data.
 
 ## No other sharing
 
-Your data is not sent to the developer or to any third party. The app has no analytics, advertising or tracking.
+Apart from Google, as described above, your data is not sent to the developer or to any third party. The app has no analytics, advertising or tracking.
 
 ## Limited use
 
@@ -35,6 +38,10 @@ including the Limited Use requirements.
 You can disconnect your Google account in the app, or revoke the app's access at any time at
 [myaccount.google.com/permissions](https://myaccount.google.com/permissions). Uninstalling the app deletes all
 of its local data.
+
+Deleting a task in the app also deletes its copy in Google Tasks while your account is connected. Disconnecting or
+uninstalling leaves existing copies in Google Tasks, where you can delete them. The developer holds no copy of your
+data.
 
 ## Contact
 

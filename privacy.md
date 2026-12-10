@@ -46,4 +46,4 @@ data.
 ## Contact
 
 Questions about this policy: open an issue at
-[github.com/main659/taskmanager-site/issues](https://github.com/main659/taskmanager-site/issues).
+[github.com/main659/lujing/issues](https://github.com/main659/lujing/issues).
